@@ -33,11 +33,11 @@ module.exports = defineConfig((Meteor) => {
               experimentalInlineMatchResource: true,
             },
           },
-          // {
-          //   test: /\.css$/,
-          //   use: ["postcss-loader"],
-          //   type: "css",
-          // },
+          {
+            test: /\.css$/,
+            use: ["postcss-loader"],
+            type: "css",
+          },
         ],
       },
     }),
